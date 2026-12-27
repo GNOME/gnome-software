@@ -242,7 +242,7 @@ gs_application_update_priority (GsApplication *self)
 	GList *windows;  /* (element-type GtkWindow) */
 	static size_t original_niceness_set = 0;
 	static int original_niceness;
-	g_autoptr(GDBusConnection) connection = NULL;
+	GDBusConnection *connection;
 	g_autoptr(GError) local_error = NULL;
 
 	windows = gtk_application_get_windows (GTK_APPLICATION (self));
