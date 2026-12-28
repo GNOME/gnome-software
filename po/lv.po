@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-software/issues\n"
-"POT-Creation-Date: 2026-10-22 10:19+0000\n"
-"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"POT-Creation-Date: 2026-11-05 16:30+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
@@ -782,7 +782,7 @@ msgstr "Vecuma vērtējums"
 msgid "_How to contribute missing information"
 msgstr "_Kā papildināt trūkstošo informāciju"
 
-#: lib/gs-app.c:6347
+#: lib/gs-app.c:6405
 msgid "Local file"
 msgstr "Lokālā datne"
 
@@ -791,26 +791,30 @@ msgstr "Lokālā datne"
 #. Example string: "Local file (RPM)"
 #. Translators: The first placeholder is an app runtime
 #. * name, the second is its version number.
-#: lib/gs-app.c:6366 src/gs-safety-context-dialog.c:588
+#: lib/gs-app.c:6424 src/gs-safety-context-dialog.c:588
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
+#: lib/gs-app.c:6485 plugins/epiphany/gs-plugin-epiphany.c:503
+msgid "Web App"
+msgstr "Tīmekļa lietotne"
+
 #. Translators: This is a heading for a row showing the package name of an app
 #. (such as ‘gnome-software-46.0-1’).
-#: lib/gs-app.c:6443 src/gs-safety-context-dialog.c:825 src/gs-safety-context-dialog.ui:92
+#: lib/gs-app.c:6506 src/gs-safety-context-dialog.c:825 src/gs-safety-context-dialog.ui:92
 msgid "Package"
 msgstr "Pakotne"
 
-#: src/gs-app-addon-row.c:96 src/gs-app-row.c:543
+#: src/gs-app-addon-row.c:96 src/gs-app-row.c:544
 msgid "Pending"
 msgstr "Gaida"
 
-#: src/gs-app-addon-row.c:100 src/gs-app-row.c:547 src/gs-details-page.c:393
+#: src/gs-app-addon-row.c:100 src/gs-app-row.c:548 src/gs-details-page.c:393
 msgid "Pending install"
 msgstr "Gaida instalēšanu"
 
-#: src/gs-app-addon-row.c:104 src/gs-app-row.c:551 src/gs-details-page.c:400
+#: src/gs-app-addon-row.c:104 src/gs-app-row.c:552 src/gs-details-page.c:400
 msgid "Pending remove"
 msgstr "Gaida noņemšanu"
 
@@ -844,79 +848,79 @@ msgstr "_Instalēt"
 msgid "_Uninstall…"
 msgstr "_Atinstalēt…"
 
-#: src/gs-app-details-page.c:60
+#: src/gs-app-details-page.c:61
 msgid "Network"
 msgstr "Tīkls"
 
-#: src/gs-app-details-page.c:60
+#: src/gs-app-details-page.c:61
 msgid "Can communicate over the network"
 msgstr "Var sazināties caur tīklu"
 
-#: src/gs-app-details-page.c:61
+#: src/gs-app-details-page.c:62
 msgid "System Services"
 msgstr "Sistēmas pakalpojumi"
 
-#: src/gs-app-details-page.c:61
+#: src/gs-app-details-page.c:62
 msgid "Can access D-Bus services on the system bus"
 msgstr "Var piekļūt D-Bus pakalpojumiem uz sistēmas kopnes"
 
-#: src/gs-app-details-page.c:62
+#: src/gs-app-details-page.c:63
 msgid "Session Services"
 msgstr "Sesijas pakalpojumi"
 
-#: src/gs-app-details-page.c:62
+#: src/gs-app-details-page.c:63
 msgid "Can access D-Bus services on the session bus"
 msgstr "Var piekļūt D-Bus pakalpojumiem uz sesijas kopnes"
 
 #. The GS_APP_PERMISSIONS_FLAGS_BUS_POLICY_OTHER is used only as a flag, with
 #. actual bus names being listed separately
-#: src/gs-app-details-page.c:64 src/gs-app-details-page.c:65 src/gs-app-details-page.c:66 src/gs-app-details-page.c:67
+#: src/gs-app-details-page.c:65 src/gs-app-details-page.c:66 src/gs-app-details-page.c:67 src/gs-app-details-page.c:68
 msgid "Devices"
 msgstr "Ierīces"
 
-#: src/gs-app-details-page.c:64
+#: src/gs-app-details-page.c:65
 msgid "Can access arbitrary devices such as webcams"
 msgstr "Var piekļūt patvaļīgām ierīcēm, piemēram, tīmekļa kamerām"
 
 #. Translators: This indicates an app can access input devices.
 #. * It’s used in a context tile, so should be short.
-#: src/gs-app-details-page.c:65 src/gs-app-context-bar.c:345 src/gs-safety-context-dialog.c:215
+#: src/gs-app-details-page.c:66 src/gs-app-context-bar.c:345 src/gs-safety-context-dialog.c:215
 msgid "Can access input devices"
 msgstr "Var piekļūt ievades ierīcēm"
 
 #. Translators: This indicates an app can access audio devices.
 #. * It’s used in a context tile, so should be short.
-#: src/gs-app-details-page.c:66 src/gs-app-context-bar.c:352
+#: src/gs-app-details-page.c:67 src/gs-app-context-bar.c:352
 msgid "Can access microphones and play audio"
 msgstr "Var piekļūt mikrofoniem un atskaņot audio"
 
-#: src/gs-app-details-page.c:67
+#: src/gs-app-details-page.c:68
 msgid "Can access system device files"
 msgstr "Var piekļūt sistēmas ierīču datnēm"
 
-#: src/gs-app-details-page.c:68
+#: src/gs-app-details-page.c:69
 msgid "Screen contents"
 msgstr "Ekrāna saturs"
 
 #. Translators: This indicates an app can access the screen/display contents.
 #. * It’s used in a context tile, so should be short.
-#: src/gs-app-details-page.c:68 src/gs-app-context-bar.c:366
+#: src/gs-app-details-page.c:69 src/gs-app-context-bar.c:366
 msgid "Can access screen contents"
 msgstr "Var piekļūt ekrāna saturam"
 
-#: src/gs-app-details-page.c:69 src/gs-app-details-page.c:70
+#: src/gs-app-details-page.c:70 src/gs-app-details-page.c:71
 msgid "Home folder"
 msgstr "Mājas mape"
 
-#: src/gs-app-details-page.c:69 src/gs-app-details-page.c:71 src/gs-app-details-page.c:74 src/gs-app-details-page.c:147
+#: src/gs-app-details-page.c:70 src/gs-app-details-page.c:72 src/gs-app-details-page.c:75 src/gs-app-details-page.c:148
 msgid "Can view, edit and create files"
 msgstr "Var skatīt, rediģēt un izveidot datnes"
 
-#: src/gs-app-details-page.c:70 src/gs-app-details-page.c:72 src/gs-app-details-page.c:75 src/gs-app-details-page.c:142
+#: src/gs-app-details-page.c:71 src/gs-app-details-page.c:73 src/gs-app-details-page.c:76 src/gs-app-details-page.c:143
 msgid "Can view files"
 msgstr "Var skatīt datnes"
 
-#: src/gs-app-details-page.c:71 src/gs-app-details-page.c:72
+#: src/gs-app-details-page.c:72 src/gs-app-details-page.c:73
 msgid "File system"
 msgstr "Datņu sistēma"
 
@@ -924,47 +928,47 @@ msgstr "Datņu sistēma"
 #. actual files being part of the read/full lists
 #. note: xdg-download is listed in filesystems_access, but we list it here
 #. again to catch subdirectories
-#: src/gs-app-details-page.c:74 src/gs-app-details-page.c:75 plugins/flatpak/gs-flatpak-utils.c:443
+#: src/gs-app-details-page.c:75 src/gs-app-details-page.c:76 plugins/flatpak/gs-flatpak-utils.c:443
 msgid "Downloads folder"
 msgstr "Lejupielāžu mape"
 
-#: src/gs-app-details-page.c:76
+#: src/gs-app-details-page.c:77
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: src/gs-app-details-page.c:76
+#: src/gs-app-details-page.c:77
 msgid "Can view and change any settings"
 msgstr "Var skatīt un mainīt jebkurus iestatījumus"
 
-#: src/gs-app-details-page.c:77
+#: src/gs-app-details-page.c:78
 msgid "Legacy display system"
 msgstr "Mantotā attēlošanas sistēma"
 
-#: src/gs-app-details-page.c:77
+#: src/gs-app-details-page.c:78
 msgid "Uses an old, insecure display system"
 msgstr "Izmanto vecu, nedrošu attēlošanas sistēmu"
 
-#: src/gs-app-details-page.c:78
+#: src/gs-app-details-page.c:79
 msgid "Sandbox escape"
 msgstr "Izkļūšana no smilškastes"
 
-#: src/gs-app-details-page.c:78
+#: src/gs-app-details-page.c:79
 msgid "Can escape the sandbox and circumvent any other restrictions"
 msgstr "Var izkļūt no smilškastes un apiet citus ierobežojumus"
 
 #. TRANSLATORS: this is where the packager did not write
 #. * a description for the update
-#: src/gs-app-details-page.c:225
+#: src/gs-app-details-page.c:226
 msgid "No update description available."
 msgstr "Nav pieejams atjauninājuma apraksts."
 
 #. FIXME support app == NULL
 #. set page title
-#: src/gs-app-details-page.c:255
+#: src/gs-app-details-page.c:256
 msgid "Update Details"
 msgstr "Sīkāka informācija par atjauninājumu"
 
-#: src/gs-app-details-page.ui:27 src/gs-app-row.c:606
+#: src/gs-app-details-page.ui:27 src/gs-app-row.c:607
 msgid "Requires additional permissions"
 msgstr "Nepieciešamas papildu atļaujas"
 
@@ -972,7 +976,7 @@ msgstr "Nepieciešamas papildu atļaujas"
 msgid "Invalid ratings data received from server"
 msgstr "No servera ir saņemti nederīgi vērtējumu dati"
 
-#: src/gs-app-reviews-dialog.c:139 src/gs-details-page.c:2435
+#: src/gs-app-reviews-dialog.c:139 src/gs-details-page.c:2439
 msgid "Could not communicate with ratings server"
 msgstr "Nevarēja sazināties ar vērtējumu serveri"
 
@@ -1523,13 +1527,13 @@ msgstr "Avots: %s"
 
 #. Translators: A message to indicate that an app has been renamed. The
 #. placeholder is the old human-readable name.
-#: src/gs-app-row.c:613
+#: src/gs-app-row.c:614
 #, c-format
 msgid "Renamed from %s"
 msgstr "Iepriekšējais nosaukums: %s"
 
 #. Replace user-provided non-localized string with a localized text
-#: src/gs-app-row.c:650 src/gs-details-page.ui:535
+#: src/gs-app-row.c:651 src/gs-details-page.ui:535
 msgid "Stopped Receiving Updates"
 msgstr "Vairs nesaņem atjauninājumus"
 
@@ -1537,7 +1541,7 @@ msgstr "Vairs nesaņem atjauninājumus"
 msgid "Critical Update"
 msgstr "Kritisks atjauninājums"
 
-#: src/gs-app-row.ui:227 src/gs-feature-tile.c:621
+#: src/gs-app-row.ui:227 src/gs-feature-tile.c:623
 msgctxt "Single app"
 msgid "Installed"
 msgstr "Instalēts"
@@ -2445,89 +2449,89 @@ msgid "Help _Translate"
 msgstr "Palīdzēt _tulkot"
 
 #. Translators: the '%s' is replaced with a developer name or a project group
-#: src/gs-details-page.c:1427
+#: src/gs-details-page.c:1428
 #, c-format
 msgid "Other Apps by %s"
 msgstr "Citas izstrādātāja %s lietotnes"
 
 #. Translators: the first %s is replaced with the developer name, the second
 #. %s is replaced with the app id
-#: src/gs-details-page.c:1463
+#: src/gs-details-page.c:1464
 #, c-format
 msgid "Developer %s has proven the ownership of %s"
 msgstr "Izstrādātājs %s ir pierādījis, ka ir %s īpašnieks"
 
 #. Translators: the %s is replaced with the app id
-#: src/gs-details-page.c:1466
+#: src/gs-details-page.c:1467
 #, c-format
 msgid "Developer has proven the ownership of %s"
 msgstr "Izstrādātājs ir pierādījis, ka ir %s īpašnieks"
 
 #. TRANSLATORS: we need a remote server to process
-#: src/gs-details-page.c:1826
+#: src/gs-details-page.c:1827
 msgid "You need internet access to write a review"
 msgstr "Lai rakstītu atsauksmi, nepieciešama interneta piekļuve"
 
-#: src/gs-details-page.c:1930
+#: src/gs-details-page.c:1934
 msgid "This app is no longer receiving updates, including security fixes"
 msgstr "Šī lietotne vairs nesaņem atjauninājumus, tai skaitā drošības labojumus"
 
-#: src/gs-details-page.c:1931
+#: src/gs-details-page.c:1935
 msgid "This app is already provided by your distribution and should not be replaced."
 msgstr "Šo lietotni jau piegādā jūsu distribūcija un to nevajadzētu aizstāt."
 
-#: src/gs-details-page.c:1932
+#: src/gs-details-page.c:1936
 msgid "This app doesn’t provide any links to a website, code repository or issue tracker."
 msgstr "Šī lietotne nepiedāvā nekādas saites uz tīmekļa vietni, koda repozitoriju vai kļūdu izsekotāju."
 
-#: src/gs-details-page.c:1934
+#: src/gs-details-page.c:1938
 msgid "This software is no longer receiving updates, including security fixes"
 msgstr "Šī programmatūra vairs nesaņem atjauninājumus, tai skaitā drošības labojumus"
 
-#: src/gs-details-page.c:1935
+#: src/gs-details-page.c:1939
 msgid "This software is already provided by your distribution and should not be replaced."
 msgstr "Šo programmatūru jau piegādā jūsu distribūcija un to nevajadzētu aizstāt."
 
-#: src/gs-details-page.c:1936
+#: src/gs-details-page.c:1940
 msgid "This software doesn’t provide any links to a website, code repository or issue tracker."
 msgstr "Šī programmatūra nepiedāvā nekādas saites uz tīmekļa vietni, koda repozitoriju vai kļūdu izsekotāju."
 
-#: src/gs-details-page.c:2027 src/gs-details-page.c:2044
+#: src/gs-details-page.c:2031 src/gs-details-page.c:2048
 #, c-format
 msgid "Software failed to retrieve information for “%s” and is unable to show the details for this app."
 msgstr "Programmatūrai neizdevās saņemt informāciju par „%s” un tā nevar parādīt sīkāku informāciju par šo lietotni."
 
-#: src/gs-details-page.c:2072
+#: src/gs-details-page.c:2076
 #, c-format
 msgid "Software could not load the file ‘%s’, as it’s not in a format supported by this system."
 msgstr "„Programmatūra” nevarēja ielādēt datni „%s”, jo tās formāts šajā sistēmā netiek atbalstīts."
 
-#: src/gs-details-page.c:2074
+#: src/gs-details-page.c:2078
 #, c-format
 msgid "Software could not load the file ‘%s’."
 msgstr "„Programmatūra” nevarēja ielādēt datni „%s”."
 
-#: src/gs-details-page.c:2103
+#: src/gs-details-page.c:2107
 #, c-format
 msgid "Software could not load the URL ‘%s’, as it’s not in a format supported by this system."
 msgstr "„Programmatūra” nevarēja ielādēt URL „%s”, jo tā formāts šajā sistēmā netiek atbalstīts."
 
-#: src/gs-details-page.c:2105
+#: src/gs-details-page.c:2109
 #, c-format
 msgid "Software could not load the URL ‘%s’."
 msgstr "„Programmatūra” nevarēja ielādēt URL „%s”."
 
-#: src/gs-details-page.c:2432
+#: src/gs-details-page.c:2436
 msgid "Invalid review response received from server"
 msgstr "No servera ir saņemta nederīga vērtējumu atbilde"
 
-#: src/gs-details-page.c:2442
+#: src/gs-details-page.c:2446
 #, c-format
 msgid "Failed to submit review for “%s”: %s"
 msgstr "Neizdevās iesniegt atsauksmi par „%s” — %s"
 
 #. display a toast to the user
-#: src/gs-details-page.c:2456
+#: src/gs-details-page.c:2460
 msgid "Review submitted successfully"
 msgstr "Atsauksme sekmīgi iesniegta"
 
@@ -3409,14 +3413,14 @@ msgstr "Pazeminājumi"
 #. part of a constructed sentence: "Provides access to additional software
 #. from [selected external sources].
 #. Some proprietary software is included."
-#: src/gs-overview-page.c:746
+#: src/gs-overview-page.c:747
 msgid "selected external sources"
 msgstr "izvēlētie ārējie avoti"
 
 #. Translators: This is the third party repositories message dialog.
 #. The %s is replaced with "selected external sources" link.
 #. Repositories Preferences is an item from Software's main menu.
-#: src/gs-overview-page.c:750
+#: src/gs-overview-page.c:751
 #, c-format
 msgid ""
 "Provides access to additional software from %s. Some proprietary software is included.\n"
@@ -3429,34 +3433,34 @@ msgstr ""
 
 #. TRANSLATORS: Heading asking whether to turn third party software
 #. repositories on of off.
-#: src/gs-overview-page.c:754
+#: src/gs-overview-page.c:755
 msgid "Enable Third Party Software Repositories?"
 msgstr "Iespējot trešās puses programmatūras repozitorijus?"
 
 #. TRANSLATORS: button to keep the third party software repositories off
-#: src/gs-overview-page.c:759
+#: src/gs-overview-page.c:760
 msgid "_Ignore"
 msgstr "_Ignorēt"
 
 #. TRANSLATORS: button to turn on third party software repositories
 #. TRANSLATORS: button to accept the agreement
-#: src/gs-overview-page.c:761 src/gs-repos-dialog.c:243
+#: src/gs-overview-page.c:762 src/gs-repos-dialog.c:243
 msgid "_Enable"
 msgstr "I_espējot"
 
-#: src/gs-overview-page.c:964
+#: src/gs-overview-page.c:965
 msgid "Available for your operating system"
 msgstr "Pieejams šajā operētājsistēmā"
 
 #. Translators: the '%s' is replaced with the distribution name, constructing
 #. for example: "Available for Fedora Linux"
-#: src/gs-overview-page.c:968
+#: src/gs-overview-page.c:969
 #, c-format
 msgid "Available for %s"
 msgstr "Pieejams distribūcijai %s"
 
 #. Translators: This is the title of the main page of the UI.
-#: src/gs-overview-page.c:1267
+#: src/gs-overview-page.c:1268
 msgid "Explore"
 msgstr "Pārlūkot"
 
@@ -3583,7 +3587,7 @@ msgstr "Iestatījumi"
 msgid "Software Updates"
 msgstr "Programmatūras atjauninājumi"
 
-#: src/gs-prefs-dialog.ui:15 src/gs-safety-context-dialog.ui:108
+#: src/gs-prefs-dialog.ui:15
 msgid "More Information"
 msgstr "Vairāk informācijas"
 
@@ -4382,6 +4386,10 @@ msgstr "Avots"
 #: src/gs-safety-context-dialog.ui:103
 msgid "SDK"
 msgstr "SDK"
+
+#: src/gs-safety-context-dialog.ui:108
+msgid "End of Life"
+msgstr "Atbalsts ir beidzies"
 
 #: src/gs-safety-context-dialog.ui:152
 msgid "This app uses an outdated version of the software platform (SDK) and might contain bugs or security vulnerabilities which will not be fixed."
@@ -5185,27 +5193,27 @@ msgstr "Kešatmiņas datus var notīrīt <a href=\"#\">_lietotnes iestatījumos<
 msgid "Storage"
 msgstr "Krātuve"
 
-#: src/gs-summary-tile.c:141
+#: src/gs-summary-tile.c:143
 #, c-format
 msgid "%s (Installed)"
 msgstr "%s (instalēts)"
 
-#: src/gs-summary-tile.c:146
+#: src/gs-summary-tile.c:148
 #, c-format
 msgid "%s (Installing)"
 msgstr "%s (instalē)"
 
-#: src/gs-summary-tile.c:151
+#: src/gs-summary-tile.c:153
 #, c-format
 msgid "%s (Downloading)"
 msgstr "%s (lejupielādē)"
 
-#: src/gs-summary-tile.c:156
+#: src/gs-summary-tile.c:158
 #, c-format
 msgid "%s (Removing)"
 msgstr "%s (noņem)"
 
-#: src/gs-summary-tile.c:177
+#: src/gs-summary-tile.c:179
 msgid "Driver indicates that it supports the current system"
 msgstr "Draiveris norāda, ka tas atbalsta pašreizējo sistēmu"
 
@@ -5768,10 +5776,6 @@ msgstr "%s atjauninājums ar jaunām iespējām un labojumiem."
 #: plugins/eos-updater/gs-plugin-eos-updater.c:1337
 msgid "EOS update service could not fetch and apply the update."
 msgstr "EOS atjauninājumu pakalpojums nevarēja saņemt un lietot atjauninājumu."
-
-#: plugins/epiphany/gs-plugin-epiphany.c:503 plugins/epiphany/gs-plugin-epiphany.c:507
-msgid "Web App"
-msgstr "Tīmekļa lietotne"
 
 #: plugins/epiphany/org.gnome.Software.Plugin.Epiphany.metainfo.xml.in:6
 msgid "Web Apps Support"
